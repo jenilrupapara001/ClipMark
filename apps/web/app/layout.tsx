@@ -14,6 +14,9 @@ export const metadata: Metadata = {
         description: 'Turn any YouTube video into navigable chapters in 60 seconds.',
         type: 'website',
     },
+    verification: {
+        google: 'VvSXRnC8iZ9S3kTt_vC91Hn4KDpbZTkhXoj74yTq6cQ',
+    },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
