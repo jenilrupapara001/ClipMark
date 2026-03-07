@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
     title: 'Clipmark — Free YouTube Timestamp & Chapter Generator',
-    description: 'Generate YouTube timestamps, chapters, transcripts & SEO metadata in 10 seconds. 100% free, no AI guessing — pulled straight from YouTube native data. No credit card required.',
+    description: 'Generate YouTube timestamps, chapters, transcripts & SEO metadata in 10 seconds. 100% free, no AI guessing — pulled straight from YouTube native data. No credit card required. Seamlessly create searchable chapters for any video instantly.',
     keywords: 'youtube timestamp generator, youtube chapter generator, free youtube transcript, youtube timestamps free, youtube to chapters',
     openGraph: {
         title: 'Clipmark — Free YouTube Timestamp Generator',
