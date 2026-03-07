@@ -70,9 +70,15 @@ app.get('/health', (_, res) => res.json({ status: 'ok', timestamp: new Date().to
 app.use(errorHandler);
 
 // Startup  start listening first, then connect services
-app.listen(PORT, () => logger.info(`🚀 API running on port ${PORT}`));
+app.listen(PORT, () => {
+    logger.info(`🚀 API running on port ${PORT}`);
+    logger.info("Environment variables loaded: " + Object.keys(process.env).join(", "));
+});
 
-connectDB().catch((err: any) => logger.error('MongoDB connection failed:', err.message));
+connectDB().catch((err: any) => {
+    logger.error('MongoDB connection failed:', err.message);
+    console.error("FULL MONGO ERROR:", err);
+});
 connectRedis().then(() => {
     logger.info('✅ Redis connected');
     startTranscriptionWorker();
