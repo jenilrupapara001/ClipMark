@@ -7,16 +7,28 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-    title: 'Clipmark  AI YouTube Timestamp Generator',
-    description: 'Turn any YouTube video into AI-generated timestamps, chapters, and SEO descriptions in 60 seconds.',
+    title: 'Clipmark — Free YouTube Timestamp & Chapter Generator',
+    description: 'Generate YouTube timestamps, chapters, transcripts & SEO metadata in 10 seconds. 100% free, no AI guessing — pulled straight from YouTube native data. No credit card required.',
+    keywords: 'youtube timestamp generator, youtube chapter generator, free youtube transcript, youtube timestamps free, youtube to chapters',
     openGraph: {
-        title: 'Clipmark  AI YouTube Timestamp Generator',
-        description: 'Turn any YouTube video into navigable chapters in 60 seconds.',
+        title: 'Clipmark — Free YouTube Timestamp Generator',
+        description: 'Get chapters, transcripts & SEO metadata from any YouTube video in 10 seconds. 100% free, forever.',
+        url: 'https://clipmark.vercel.app',
+        siteName: 'Clipmark',
+        images: [{ url: 'https://clipmark.vercel.app/og-image.png', width: 1200, height: 630 }],
         type: 'website',
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: 'Clipmark — Free YouTube Timestamp Generator',
+        description: 'Timestamps in 10 seconds. No AI. No cost. Forever free.',
+        images: ['https://clipmark.vercel.app/og-image.png'],
     },
     verification: {
         google: 'VvSXRnC8iZ9S3kTt_vC91Hn4KDpbZTkhXoj74yTq6cQ',
     },
+    robots: { index: true, follow: true },
+    alternates: { canonical: 'https://clipmark.vercel.app' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
