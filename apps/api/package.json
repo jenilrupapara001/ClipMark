@@ -5,7 +5,8 @@
         "predev": "lsof -ti :8080 | xargs kill -9 2>/dev/null || true",
         "dev": "nodemon --exec ts-node src/index.ts",
         "build": "tsc",
-        "start": "node dist/apps/api/src/index.js"
+        "postbuild": "cp -r dist/apps/api/src/* dist/ 2>/dev/null || true",
+        "start": "node dist/index.js"
     },
     "dependencies": {
         "@clerk/clerk-sdk-node": "^4.12.0",
